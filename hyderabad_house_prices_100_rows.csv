@@ -1,0 +1,101 @@
+area_sqft,location,bedrooms,bathrooms,property_age_years,floor_number,total_floors,parking_spaces,furnishing,price_inr
+1000,Kukatpally,2,2,5,3,10,1,Furnished,5050000
+2350,Kondapur,4,4,10,0,4,0,Unfurnished,12380000
+2400,Kompally,4,4,15,7,20,1,Furnished,9230000
+1150,Bachupally,2,1,10,4,15,1,Unfurnished,5010000
+900,Miyapur,2,2,1,13,15,1,Furnished,4740000
+2100,Saroor Nagar,4,3,1,2,20,2,Semi-Furnished,10620000
+1800,Manikonda,3,2,3,0,5,1,Semi-Furnished,10700000
+950,Nallagandla,2,2,5,20,25,1,Unfurnished,5000000
+1500,Patancheru,3,2,1,3,8,1,Semi-Furnished,5870000
+2400,Narsingi,4,4,7,1,4,0,Semi-Furnished,15610000
+1650,Uppal,3,3,12,14,20,1,Semi-Furnished,7190000
+2350,Chandanagar,4,4,10,11,20,1,Unfurnished,10890000
+800,Nagole,1,1,2,6,8,2,Unfurnished,3830000
+2100,Chinthal,4,3,5,0,4,2,Semi-Furnished,8840000
+1550,Serilingampally,3,3,2,0,25,1,Furnished,8670000
+950,Gachibowli,2,1,5,2,10,1,Unfurnished,7510000
+2300,LB Nagar,4,4,7,0,25,0,Semi-Furnished,15770000
+1600,Attapur,3,3,0,9,10,0,Unfurnished,8300000
+2350,Pocharam,4,4,2,17,25,1,Semi-Furnished,10560000
+1300,Shankarpalli,2,1,3,6,12,1,Semi-Furnished,4540000
+1400,Rajendra Nagar,3,3,1,0,15,2,Furnished,9940000
+850,Bolarum,2,1,0,1,10,0,Semi-Furnished,3190000
+2200,Shadnagar,4,4,15,7,8,1,Semi-Furnished,7090000
+950,Tellapur,2,1,10,6,15,1,Semi-Furnished,7820000
+950,Kokapet,2,2,10,12,15,0,Unfurnished,7840000
+1050,Maheshwaram,2,2,2,7,12,1,Unfurnished,3960000
+2400,Bandlaguda Jagir,4,4,0,0,4,1,Unfurnished,14360000
+1900,Gopanpally,4,4,2,0,20,1,Semi-Furnished,9790000
+1550,Malkajgiri,3,3,15,4,25,1,Semi-Furnished,6290000
+2350,Medchal,4,4,7,0,4,2,Semi-Furnished,7690000
+1150,Yapral,2,2,15,1,5,0,Furnished,5390000
+1900,Adibatla,4,4,3,0,4,1,Furnished,7100000
+1450,Alwal,3,3,7,4,10,1,Unfurnished,6030000
+1650,Hayathnagar,3,3,0,19,25,2,Unfurnished,5280000
+1450,Nanakramguda,3,3,7,1,5,1,Semi-Furnished,14840000
+1600,Gandipet,3,2,15,2,4,0,Unfurnished,11320000
+2400,Ghatkesar,4,4,5,9,12,1,Furnished,4400000
+1450,Kothapet,3,2,12,0,12,0,Furnished,7060000
+650,Madhapur,1,1,2,2,12,1,Furnished,5160000
+1000,Puppalaguda,2,2,2,2,4,2,Furnished,6210000
+1600,Sainikpuri,3,3,0,3,15,1,Furnished,7180000
+1950,Shaikpet,4,3,2,2,10,1,Semi-Furnished,14440000
+1700,Begumpet,3,3,3,2,12,0,Semi-Furnished,10840000
+1350,Kushaiguda,3,3,12,4,15,1,Unfurnished,5730000
+1700,Moti Nagar,3,3,1,5,12,2,Semi-Furnished,19050000
+1700,Nizampet,3,3,1,2,12,2,Semi-Furnished,8180000
+1750,Vanasthalipuram,3,2,7,19,20,2,Unfurnished,8440000
+1450,Amberpet,3,3,10,1,4,1,Semi-Furnished,7820000
+1700,Kismatpur,3,2,7,2,5,2,Semi-Furnished,15130000
+1550,Ameerpet,3,2,2,6,10,1,Furnished,12930000
+1600,Banjara Hills,3,3,15,2,4,1,Unfurnished,12210000
+1650,Jubilee Hills,3,3,12,21,25,1,Furnished,27200000
+1150,Kukatpally,2,1,1,8,12,2,Semi-Furnished,5820000
+1400,Kondapur,3,2,5,3,10,1,Unfurnished,7540000
+850,Kompally,2,2,10,6,10,1,Semi-Furnished,3200000
+650,Bachupally,1,1,10,2,10,2,Semi-Furnished,2510000
+1000,Miyapur,2,2,2,21,25,2,Furnished,5760000
+2050,Saroor Nagar,4,3,15,17,20,1,Unfurnished,9010000
+1450,Manikonda,3,3,5,20,25,1,Semi-Furnished,7760000
+1400,Nallagandla,3,3,7,14,15,2,Unfurnished,7100000
+1100,Patancheru,2,1,3,3,5,1,Semi-Furnished,4270000
+1300,Narsingi,2,2,10,3,4,1,Unfurnished,8990000
+1850,Uppal,3,3,15,7,10,1,Semi-Furnished,7950000
+1700,Chandanagar,3,2,10,7,8,1,Furnished,8960000
+700,Nagole,1,1,10,7,8,1,Unfurnished,3070000
+2100,Chinthal,4,4,7,8,20,1,Semi-Furnished,8890000
+2350,Serilingampally,4,4,7,1,10,0,Unfurnished,12060000
+700,Gachibowli,1,1,2,2,10,1,Furnished,5670000
+2100,LB Nagar,4,3,5,2,15,2,Furnished,15180000
+1150,Attapur,2,2,1,2,4,2,Furnished,6330000
+1250,Pocharam,2,2,3,2,5,2,Unfurnished,5630000
+750,Shankarpalli,1,1,15,11,20,0,Furnished,2350000
+1950,Rajendra Nagar,4,4,1,11,20,1,Furnished,13620000
+2300,Bolarum,4,3,5,14,25,1,Furnished,9500000
+1400,Shadnagar,3,3,5,7,25,1,Furnished,4830000
+700,Tellapur,1,1,7,7,8,1,Semi-Furnished,5990000
+1500,Kokapet,3,2,0,1,10,1,Furnished,14570000
+1400,Maheshwaram,3,2,12,14,25,0,Unfurnished,4710000
+1400,Bandlaguda Jagir,3,3,7,17,25,2,Semi-Furnished,8430000
+1700,Gopanpally,3,3,12,4,12,1,Unfurnished,6770000
+1000,Malkajgiri,2,1,15,3,8,1,Furnished,4570000
+2300,Medchal,4,3,5,1,5,1,Unfurnished,6990000
+2350,Yapral,4,4,5,0,4,2,Semi-Furnished,12020000
+2200,Adibatla,4,4,0,7,12,1,Semi-Furnished,7990000
+1450,Alwal,3,3,1,3,5,1,Unfurnished,6380000
+1100,Hayathnagar,2,2,5,1,5,0,Furnished,4170000
+1350,Nanakramguda,3,2,10,14,25,1,Furnished,15510000
+800,Gandipet,1,1,1,3,10,1,Furnished,6080000
+2400,Ghatkesar,4,4,2,3,4,1,Furnished,4610000
+1350,Kothapet,3,3,5,2,25,1,Semi-Furnished,7180000
+1250,Madhapur,2,2,1,2,10,1,Unfurnished,8240000
+1600,Puppalaguda,3,2,5,3,25,1,Furnished,10050000
+1500,Sainikpuri,3,2,15,14,25,0,Furnished,5940000
+1650,Shaikpet,3,2,5,0,4,1,Furnished,14030000
+700,Begumpet,1,1,5,1,4,1,Furnished,4430000
+1200,Kushaiguda,2,1,10,2,25,1,Semi-Furnished,5720000
+950,Moti Nagar,2,2,7,15,20,1,Furnished,11040000
+2400,Nizampet,4,4,12,2,5,1,Semi-Furnished,11050000
+2250,Vanasthalipuram,4,4,15,13,25,0,Unfurnished,10430000
+2200,Amberpet,4,3,12,1,4,1,Furnished,11970000
